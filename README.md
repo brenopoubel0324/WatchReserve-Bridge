@@ -4,6 +4,11 @@ Ponte experimental para o laboratório do [WatchReserve](https://github.com/bren
 baseada no Shevery 14.4.0. O módulo `wear` substitui a interface de telefone por telas
 roláveis para relógios circulares. Consulte [a proveniência e as licenças](NOTICE-WatchReserve.md).
 
+Este repositório público é destinado ao desenvolvimento da ponte. Para
+instalar a prévia do aplicativo principal, use o
+[catálogo do WatchReserve](https://github.com/brenopoubel0324/watchreserve-app#downloads).
+O roteiro de instalação abaixo é para o laboratório.
+
 Nesta etapa, o cliente autorizado é exclusivamente o APK de desenvolvimento
 `dev.brenopoubel.watchreserve.advancedlab`, versão 0.2-readonly-sessions, código 2, com assinatura fixada
 em `AllowedClient.java`. Outros builds exigem qualificação e atualização desse contrato.
