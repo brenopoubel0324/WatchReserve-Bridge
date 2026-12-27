@@ -4,6 +4,14 @@ Ponte experimental para o laboratório do [WatchReserve](https://github.com/bren
 baseada no Shevery 14.4.0. O módulo `wear` substitui a interface de telefone por telas
 roláveis para relógios circulares. Consulte [a proveniência e as licenças](NOTICE-WatchReserve.md).
 
+## O que mudou para o relógio
+
+A adaptação concentra a interface e o pedido de autorização no [módulo Wear](wear/).
+O gerenciador de telefone permanece como referência. A ponte tem identidade e
+assinatura próprias e restringe o acesso ao cliente de laboratório descrito abaixo.
+O [registro de alterações sobre o Shevery](NOTICE-WatchReserve.md) separa o que foi
+reutilizado das mudanças no servidor e na comunicação com o relógio.
+
 Este repositório público é destinado ao desenvolvimento da ponte. Para
 instalar a prévia do aplicativo principal, use o
 [catálogo do WatchReserve](https://github.com/brenopoubel0324/watchreserve-app#downloads).
